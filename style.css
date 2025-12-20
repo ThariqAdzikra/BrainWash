@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #E3F2FD;
+    color: #333;
+}
+.navbar{
+    background-color: #2196F3;
+}
+.nav-link:hover {
+    color: #FCC737 !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #1E88E5, #64B5F6);
+    color: white;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+.btn{
+    background-color: #FCC737;
+    color: black;
+}
+.hero-section img{
+    max-width: 80%;
+}
+.judul1{
+    color: #2196F3;
+}
+.game-card {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.game-card:hover {
+    transform: scale(1.02);
+}
+
+.function-card {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    background-color: #f8f9fa;
+}
+
+.function-card:hover {
+    background-color: #FCC737;
+    transform: scale(1.02);
+}
+
+
+.function-card:hover .card-text {
+    color: #495057;
+}
+
+.footer{
+    background-color: #2196F3;
+}
+

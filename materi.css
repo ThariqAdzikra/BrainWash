@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #E3F2FD;
+    color: #333;
+}
+.navbar{
+    background-color: #2196F3;
+}
+.nav-link:hover {
+    color: #FCC737 !important;
+}
+
+footer{
+    background-color: #2196F3;
+}
+
+.judulBesar{
+    background-color: #2196F3;
+}
+
+.judul{
+    color: #2196F3;
+}
+
+.ilustrasiPenjumlahan img{
+    max-width: 350px;
+}
+.ilustrasiPengurangan img{
+    max-width: 350px;
+}
+.ilustrasiPerkalian img{
+    max-width: 350px;
+}
+.utama{
+    max-width: 1000px;
+}
+.card {
+    border: 2px solid #2196F3;
+}
+.card-body {
+    color: #2196F3;
+}
+  
+footer .text-white {
+    font-size: 14px;
+}
+  
+footer .fs-4 {
+    font-size: 1.25rem;
+}
+
+.mulai{
+    background-color:#2196F3 ;
+}
+
+
+  
