@@ -1,7 +1,7 @@
 # 🧠 BrainWash - Interactive Math Learning Game
 
 <p align="center">
-  <img src="img/logo.png" alt="BrainWash Logo" width="120">
+  <img src="img/banner.png" alt="BrainWash Mascot" width="400">
 </p>
 
 <p align="center">
@@ -117,14 +117,6 @@ BrainWash/
 | 🔵 Primary Blue | `#2196F3` | Navbar, footer, judul |
 | 🔷 Light Blue | `#E3F2FD` | Background |
 | 🟡 Accent Yellow | `#FCC737` | Tombol, hover effect |
-
----
-
-## 📸 Screenshot
-
-<p align="center">
-  <img src="img/hero.png" alt="BrainWash Hero" width="300">
-</p>
 
 ---
 
